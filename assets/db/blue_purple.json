@@ -1,0 +1,92 @@
+[
+  {
+    "id": 501,
+    "name": "eggplant",
+    "description": "The deep purple skin contains nasunin, an antioxidant that protects the lipid membranes of your intestinal cells.",
+    "image": "eggplant_icon",
+    "color_category": "blue_purple",
+    "benefits": ["nasunin", "intestinal cell protection", "bulk fiber"],
+    "properties": {"family": "Nightshade", "best_eaten": ["roasted", "grilled", "baked"]}
+  },
+  {
+    "id": 502,
+    "name": "purple sweet potato",
+    "description": "Packed with resistant starch and anthocyanins that synergistically promote the growth of Bifidobacterium.",
+    "image": "purple_sweet_potato_icon",
+    "color_category": "blue_purple",
+    "benefits": ["Bifidobacterium growth", "resistant starch", "anthocyanins"],
+    "properties": {"family": "Morning Glory", "best_eaten": ["baked", "steamed"]}
+  },
+  {
+    "id": 503,
+    "name": "purple cauliflower",
+    "description": "Combines gut-healing glucosinolates with the polyphenol power of anthocyanins, making it an elite anti-inflammatory.",
+    "image": "purple_cauliflower_icon",
+    "color_category": "blue_purple",
+    "benefits": ["glucosinolates", "elite anti-inflammatory", "vitamin C"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["roasted", "raw"]}
+  },
+  {
+    "id": 504,
+    "name": "purple carrots",
+    "description": "Contain high amounts of fermentable pectin and protective pigments.",
+    "image": "purple_carrot_icon",
+    "color_category": "blue_purple",
+    "benefits": ["fermentable pectin", "ancient prebiotics", "vitamin A"],
+    "properties": {"family": "Apiaceae", "best_eaten": ["raw", "roasted"]}
+  },
+  {
+    "id": 505,
+    "name": "purple asparagus",
+    "description": "Slightly sweeter than green asparagus, providing a massive dose of the prebiotic fiber inulin.",
+    "image": "purple_asparagus_icon",
+    "color_category": "blue_purple",
+    "benefits": ["inulin fiber", "lactobacilli fuel", "rutin"],
+    "properties": {"family": "Asparagaceae", "best_eaten": ["lightly steamed", "raw"]}
+  },
+  {
+    "id": 506,
+    "name": "purple potatoes",
+    "description": "Their deeply pigmented flesh transforms into gut-healing resistant starch when cooked and cooled.",
+    "image": "purple_potato_icon",
+    "color_category": "blue_purple",
+    "benefits": ["gut barrier repair", "resistant starch", "potassium"],
+    "properties": {"family": "Nightshade", "best_eaten": ["boiled and cooled", "roasted"]}
+  },
+  {
+    "id": 507,
+    "name": "purple kale",
+    "description": "Delivers a dense matrix of insoluble fiber, sweeping the colon while depositing protective antioxidants.",
+    "image": "purple_kale_icon",
+    "color_category": "blue_purple",
+    "benefits": ["colon sweeper", "gut wall protection", "calcium"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["massaged raw", "baked"]}
+  },
+  {
+    "id": 508,
+    "name": "purple bell pepper",
+    "description": "Contains unique phenolic profiles that encourage a highly diverse microbial environment in the gut.",
+    "image": "purple_pepper_icon",
+    "color_category": "blue_purple",
+    "benefits": ["unique phenolics", "microbial diversity", "crunchy fiber"],
+    "properties": {"family": "Nightshade", "best_eaten": ["raw", "stuffed"]}
+  },
+  {
+    "id": 509,
+    "name": "purple string beans",
+    "description": "A visually striking legume that offers gentle, low-FODMAP soluble fiber for sensitive microbiomes.",
+    "image": "purple_beans_icon",
+    "color_category": "blue_purple",
+    "benefits": ["low-FODMAP", "gentle soluble fiber", "anthocyanins"],
+    "properties": {"family": "Legume", "best_eaten": ["blanched", "steamed"]}
+  },
+  {
+    "id": 510,
+    "name": "black beans",
+    "description": "Their dark color comes from anthocyanins, making them a powerful combination of antioxidants and dense, gut-healing fiber.",
+    "image": "black_beans_icon",
+    "color_category": "blue_purple",
+    "benefits": ["anthocyanins", "dense fiber", "plant protein"],
+    "properties": {"family": "Legume", "best_eaten": ["stewed", "boiled", "mashed"]}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 201,
+    "name": "broccoli",
+    "description": "Broccoli is a cruciferous powerhouse rich in sulforaphane, which reduces inflammation and supports a healthy gut lining.",
+    "image": "broccoli_icon",
+    "color_category": "green",
+    "benefits": ["high fiber", "vitamin C", "sulforaphane"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["steamed", "roasted", "raw"]}
+  },
+  {
+    "id": 202,
+    "name": "spinach",
+    "description": "This leafy green contains a unique sugar molecule called SQ, which acts as a primary food source for good gut bacteria.",
+    "image": "spinach_icon",
+    "color_category": "green",
+    "benefits": ["iron", "folate", "prebiotic sugars"],
+    "properties": {"family": "Amaranthaceae", "best_eaten": ["raw", "lightly sautéed"]}
+  },
+  {
+    "id": 203,
+    "name": "asparagus",
+    "description": "Asparagus is incredibly rich in inulin, an indigestible prebiotic fiber that specifically feeds Bifidobacteria.",
+    "image": "asparagus_icon",
+    "color_category": "green",
+    "benefits": ["inulin fiber", "vitamin K", "diuretic properties"],
+    "properties": {"family": "Asparagaceae", "best_eaten": ["grilled", "steamed"]}
+  },
+  {
+    "id": 204,
+    "name": "kale",
+    "description": "A dense leafy green packed with glucosinolates, which gut bacteria convert into active compounds that regulate inflammation.",
+    "image": "kale_icon",
+    "color_category": "green",
+    "benefits": ["vitamin A", "vitamin K", "antioxidants"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["massaged raw", "baked"]}
+  },
+  {
+    "id": 205,
+    "name": "brussels sprouts",
+    "description": "These mini-cabbages provide excellent bulk to your stool and help detoxify the digestive tract.",
+    "image": "brussels_sprouts_icon",
+    "color_category": "green",
+    "benefits": ["high fiber", "vitamin C", "detoxifying enzymes"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["roasted", "shaved raw"]}
+  },
+  {
+    "id": 206,
+    "name": "green peas",
+    "description": "Packed with plant protein and fermentable fibers that keep your microbiome active and healthy.",
+    "image": "peas_icon",
+    "color_category": "green",
+    "benefits": ["plant protein", "fermentable fiber", "thiamine"],
+    "properties": {"family": "Legume", "best_eaten": ["steamed", "mashed"]}
+  },
+  {
+    "id": 207,
+    "name": "zucchini",
+    "description": "High in water and a soothing fiber that is highly beneficial for the gastrointestinal lining.",
+    "image": "zucchini_icon",
+    "color_category": "green",
+    "benefits": ["hydration", "soothing fiber", "potassium"],
+    "properties": {"family": "Gourd", "best_eaten": ["sautéed", "roasted", "raw"]}
+  },
+  {
+    "id": 208,
+    "name": "green beans",
+    "description": "A low-FODMAP vegetable that provides gentle, easily digestible fiber for sensitive digestive tracts.",
+    "image": "green_beans_icon",
+    "color_category": "green",
+    "benefits": ["gentle fiber", "vitamin K", "low-FODMAP"],
+    "properties": {"family": "Legume", "best_eaten": ["steamed", "blanched", "roasted"]}
+  },
+  {
+    "id": 209,
+    "name": "celery",
+    "description": "Contains pectin-based polysaccharides that have been shown to improve the lining of the stomach.",
+    "image": "celery_icon",
+    "color_category": "green",
+    "benefits": ["hydration", "stomach lining support", "apigenin"],
+    "properties": {"family": "Apiaceae", "best_eaten": ["raw", "juiced"]}
+  },
+  {
+    "id": 210,
+    "name": "cucumber",
+    "description": "Extremely hydrating and contains enzymes that help break down proteins in your digestive system.",
+    "image": "cucumber_icon",
+    "color_category": "green",
+    "benefits": ["digestive enzymes", "hydration", "vitamin K"],
+    "properties": {"family": "Gourd", "best_eaten": ["raw", "pickled"]}
+  },
+  {
+    "id": 211,
+    "name": "green cabbage",
+    "description": "Extremely rich in L-glutamine, an amino acid crucial for healing and repairing the intestinal mucosal lining.",
+    "image": "green_cabbage_icon",
+    "color_category": "green",
+    "benefits": ["L-glutamine", "vitamin C", "fermentable"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["fermented", "raw", "sautéed"]}
+  },
+  {
+    "id": 212,
+    "name": "romaine lettuce",
+    "description": "A highly hydrating leafy green that provides a gentle source of soluble fiber.",
+    "image": "romaine_icon",
+    "color_category": "green",
+    "benefits": ["hydration", "gentle fiber", "folate"],
+    "properties": {"family": "Asteraceae", "best_eaten": ["raw", "grilled"]}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 401,
+    "name": "red tomato",
+    "description": "Rich in lycopene, a potent antioxidant shown to positively alter the gut microbiome profile.",
+    "image": "red_tomato_icon",
+    "color_category": "red",
+    "benefits": ["lycopene", "oxidative stress reduction", "vitamin C"],
+    "properties": {"family": "Nightshade", "best_eaten": ["roasted", "stewed", "raw"]}
+  },
+  {
+    "id": 402,
+    "name": "red onion",
+    "description": "Provides a massive dose of inulin prebiotics paired with anthocyanins that protect the lower intestine.",
+    "image": "red_onion_icon",
+    "color_category": "red",
+    "benefits": ["anthocyanins", "FOS prebiotics", "quercetin"],
+    "properties": {"family": "Allium", "best_eaten": ["raw", "pickled", "roasted"]}
+  },
+  {
+    "id": 403,
+    "name": "red cabbage",
+    "description": "Contains L-glutamine to help heal leaky gut and repair the mucosal lining.",
+    "image": "red_cabbage_icon",
+    "color_category": "red",
+    "benefits": ["L-glutamine", "mucosal repair", "fermentable fiber"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["fermented", "raw", "braised"]}
+  },
+  {
+    "id": 404,
+    "name": "beetroot",
+    "description": "Packed with unique fibers that specifically boost the levels of beneficial Akkermansia bacteria.",
+    "image": "beetroot_icon",
+    "color_category": "red",
+    "benefits": ["betalains", "boosts Akkermansia", "nitrates"],
+    "properties": {"family": "Amaranthaceae", "best_eaten": ["roasted", "steamed", "raw"]}
+  },
+  {
+    "id": 405,
+    "name": "radish",
+    "description": "These crunchy root vegetables contain a hardy, sweeping fiber that clears trapped waste from the colon.",
+    "image": "radish_icon",
+    "color_category": "red",
+    "benefits": ["colon sweeper", "glucosinolates", "digestive enzymes"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["raw", "pickled"]}
+  },
+  {
+    "id": 406,
+    "name": "red bell pepper",
+    "description": "Offers the highest concentration of gut-healing polyphenols and vitamin C among bell peppers.",
+    "image": "red_bell_pepper_icon",
+    "color_category": "red",
+    "benefits": ["immune tissue support", "polyphenols", "vitamin C"],
+    "properties": {"family": "Nightshade", "best_eaten": ["raw", "roasted", "sautéed"]}
+  },
+  {
+    "id": 407,
+    "name": "cherry tomatoes",
+    "description": "The high skin-to-flesh ratio provides an intensely concentrated dose of insoluble fiber and lycopene.",
+    "image": "cherry_tomato_icon",
+    "color_category": "red",
+    "benefits": ["concentrated lycopene", "high skin fiber", "hydration"],
+    "properties": {"family": "Nightshade", "best_eaten": ["raw", "blistered"]}
+  },
+  {
+    "id": 408,
+    "name": "red potatoes",
+    "description": "When boiled and cooled, their starches convert into resistant starch, a top-tier fuel for gut bacteria.",
+    "image": "red_potato_icon",
+    "color_category": "red",
+    "benefits": ["resistant starch", "butyrate fuel", "potassium"],
+    "properties": {"family": "Nightshade", "best_eaten": ["boiled and cooled", "roasted"]}
+  },
+  {
+    "id": 409,
+    "name": "kidney beans",
+    "description": "A powerhouse of resistant starch and fermentable fiber that drastically increases gut microbiome diversity.",
+    "image": "kidney_bean_icon",
+    "color_category": "red",
+    "benefits": ["microbiome diversity", "resistant starch", "plant protein"],
+    "properties": {"family": "Legume", "best_eaten": ["fully boiled", "stewed"]}
+  },
+  {
+    "id": 410,
+    "name": "red leaf lettuce",
+    "description": "Provides gentle, easily tolerated soluble fiber and high water content for sensitive digestion.",
+    "image": "red_lettuce_icon",
+    "color_category": "red",
+    "benefits": ["sensitive digestion", "gentle soluble fiber", "hydration"],
+    "properties": {"family": "Asteraceae", "best_eaten": ["raw"]}
+  },
+  {
+    "id": 411,
+    "name": "red swiss chard",
+    "description": "The red stalks contain potent pigments that work alongside its dense fiber to reduce colon inflammation.",
+    "image": "red_chard_icon",
+    "color_category": "red",
+    "benefits": ["large intestine support", "betalains", "magnesium"],
+    "properties": {"family": "Amaranthaceae", "best_eaten": ["sautéed", "braised"]}
+  },
+  {
+    "id": 412,
+    "name": "rhubarb",
+    "description": "Though often treated as a fruit, this vegetable provides mucilaginous fiber that soothes digestive inflammation.",
+    "image": "rhubarb_icon",
+    "color_category": "red",
+    "benefits": ["mucilaginous fiber", "tract soothing", "anthocyanins"],
+    "properties": {"family": "Polygonaceae", "best_eaten": ["stewed", "baked"]}
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": 301,
+    "name": "carrots",
+    "description": "Rich in pectin, a highly fermentable soluble fiber that feeds beneficial gut bacteria.",
+    "image": "carrot_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["pectin fiber", "beta-carotene", "gut transit"],
+    "properties": {"family": "Apiaceae", "best_eaten": ["raw", "roasted", "steamed"]}
+  },
+  {
+    "id": 302,
+    "name": "sweet potatoes",
+    "description": "When cooked and cooled, sweet potatoes develop resistant starch, feeding butyrate-producing microbes.",
+    "image": "sweet_potato_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["resistant starch", "vitamin A", "butyrate production"],
+    "properties": {"family": "Morning Glory", "best_eaten": ["baked", "roasted"]}
+  },
+  {
+    "id": 303,
+    "name": "butternut squash",
+    "description": "Contains high amounts of soluble fiber that dissolves to soothe the intestinal lining.",
+    "image": "butternut_squash_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["soothing soluble fiber", "potassium", "vitamin C"],
+    "properties": {"family": "Gourd", "best_eaten": ["roasted", "puréed"]}
+  },
+  {
+    "id": 304,
+    "name": "yellow bell pepper",
+    "description": "Packed with polyphenols that actively shape the gut microbiota by stimulating beneficial bacteria.",
+    "image": "yellow_pepper_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["polyphenols", "vitamin C", "microbiome shaping"],
+    "properties": {"family": "Nightshade", "best_eaten": ["raw", "sautéed"]}
+  },
+  {
+    "id": 305,
+    "name": "orange bell pepper",
+    "description": "Rich in beta-carotene and lutein, which support the mucosal immune system within the GI tract.",
+    "image": "orange_pepper_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["mucosal immunity", "lutein", "hydration"],
+    "properties": {"family": "Nightshade", "best_eaten": ["raw", "roasted"]}
+  },
+  {
+    "id": 306,
+    "name": "pumpkin",
+    "description": "A fantastic source of mucilaginous fiber, which coats and protects the stomach lining.",
+    "image": "pumpkin_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["mucilage", "stomach coating", "zinc"],
+    "properties": {"family": "Gourd", "best_eaten": ["puréed", "roasted"]}
+  },
+  {
+    "id": 307,
+    "name": "sweet corn",
+    "description": "Contains insoluble fiber that survives digestion intact, feeding specific fermenting bacteria deep in the intestine.",
+    "image": "corn_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["cellulose fiber", "deep fermentation", "b-vitamins"],
+    "properties": {"family": "Poaceae", "best_eaten": ["steamed", "grilled"]}
+  },
+  {
+    "id": 308,
+    "name": "yellow tomatoes",
+    "description": "Lower in acid than red tomatoes, they provide chlorogenic acid to reduce gut inflammation.",
+    "image": "yellow_tomato_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["low acid", "chlorogenic acid", "anti-inflammatory"],
+    "properties": {"family": "Nightshade", "best_eaten": ["raw", "roasted"]}
+  },
+  {
+    "id": 309,
+    "name": "yellow onion",
+    "description": "One of nature's highest sources of inulin prebiotics, essential fuel for Lactobacilli.",
+    "image": "yellow_onion_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["massive prebiotics", "FOS", "quercetin"],
+    "properties": {"family": "Allium", "best_eaten": ["sautéed", "raw"]}
+  },
+  {
+    "id": 310,
+    "name": "spaghetti squash",
+    "description": "A high-bulk vegetable that acts as a physical sweep for the colon, promoting regular bowel movements.",
+    "image": "spaghetti_squash_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["colon sweep", "bowel regularity", "low calorie"],
+    "properties": {"family": "Gourd", "best_eaten": ["baked", "shredded"]}
+  },
+  {
+    "id": 311,
+    "name": "golden beets",
+    "description": "Rich in betaxanthins, pigments with strong anti-inflammatory properties that aid gut lining repair.",
+    "image": "golden_beet_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["betaxanthins", "gut lining repair", "folate"],
+    "properties": {"family": "Amaranthaceae", "best_eaten": ["roasted", "steamed"]}
+  },
+  {
+    "id": 312,
+    "name": "yellow zucchini",
+    "description": "Provides abundant water and fiber, which hydrates the digestive tract and prevents constipation.",
+    "image": "yellow_zucchini_icon",
+    "color_category": "orange_yellow",
+    "benefits": ["tract hydration", "mucilage", "prevents constipation"],
+    "properties": {"family": "Gourd", "best_eaten": ["sautéed", "raw"]}
+  }
+]

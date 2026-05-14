@@ -1,0 +1,110 @@
+[
+  {
+    "id": 601,
+    "name": "garlic",
+    "description": "A powerful prebiotic that feeds beneficial Bifidobacteria while releasing antimicrobial allicin.",
+    "image": "garlic_icon",
+    "color_category": "white_brown",
+    "benefits": ["allicin", "pathogen defense", "prebiotic fuel"],
+    "properties": {"family": "Allium", "best_eaten": ["raw minced", "roasted"]}
+  },
+  {
+    "id": 602,
+    "name": "white onion",
+    "description": "Packed with inulin and FOS, which travel to the colon to feed bacteria responsible for immune strength.",
+    "image": "white_onion_icon",
+    "color_category": "white_brown",
+    "benefits": ["immune support", "inulin", "FOS"],
+    "properties": {"family": "Allium", "best_eaten": ["raw", "sautéed"]}
+  },
+  {
+    "id": 603,
+    "name": "cauliflower",
+    "description": "Contains glucosinolates which help maintain the integrity of the intestinal lining and prevent leaky gut.",
+    "image": "cauliflower_icon",
+    "color_category": "white_brown",
+    "benefits": ["gut lining integrity", "glucosinolates", "vitamin C"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["roasted", "steamed", "riced"]}
+  },
+  {
+    "id": 604,
+    "name": "white button mushroom",
+    "description": "Provides beta-glucans that stimulate the immune cells residing in the gut lining.",
+    "image": "button_mushroom_icon",
+    "color_category": "white_brown",
+    "benefits": ["beta-glucans", "immune stimulation", "b-vitamins"],
+    "properties": {"family": "Agaricaceae", "best_eaten": ["sautéed", "roasted"]}
+  },
+  {
+    "id": 605,
+    "name": "parsnip",
+    "description": "Rich in soluble fiber that forms a soothing gel in the digestive tract, reducing inflammation.",
+    "image": "parsnip_icon",
+    "color_category": "white_brown",
+    "benefits": ["soothing gel fiber", "anti-inflammatory", "folate"],
+    "properties": {"family": "Apiaceae", "best_eaten": ["roasted", "mashed"]}
+  },
+  {
+    "id": 606,
+    "name": "turnip",
+    "description": "A hardy root that provides bulk and roughage, sweeping the colon clean and promoting regularity.",
+    "image": "turnip_icon",
+    "color_category": "white_brown",
+    "benefits": ["colon sweeper", "roughage", "calcium"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["roasted", "boiled"]}
+  },
+  {
+    "id": 607,
+    "name": "shiitake mushroom",
+    "description": "Contains unique polysaccharides that positively alter the composition of the gut microbiota.",
+    "image": "shiitake_icon",
+    "color_category": "white_brown",
+    "benefits": ["lentinan", "microbiota composition", "umami flavor"],
+    "properties": {"family": "Marasmiaceae", "best_eaten": ["sautéed", "in broths"]}
+  },
+  {
+    "id": 608,
+    "name": "white cabbage",
+    "description": "The foundational ingredient for sauerkraut, acting as a delivery vehicle for live Lactobacillus bacteria.",
+    "image": "white_cabbage_icon",
+    "color_category": "white_brown",
+    "benefits": ["lactobacillus delivery", "fermentable", "vitamin C"],
+    "properties": {"family": "Cruciferous", "best_eaten": ["fermented", "raw"]}
+  },
+  {
+    "id": 609,
+    "name": "chickpeas",
+    "description": "Also known as garbanzo beans, this highly accessible legume is packed with resistant starch that actively fuels beneficial gut flora.",
+    "image": "chickpeas_icon",
+    "color_category": "white_brown",
+    "benefits": ["resistant starch", "plant protein", "bowel regularity"],
+    "properties": {"family": "Legume", "best_eaten": ["roasted", "boiled", "mashed hummus"]}
+  },
+  {
+    "id": 610,
+    "name": "water chestnut",
+    "description": "Retains its crunch even when cooked, providing excellent insoluble fiber that speeds up waste elimination.",
+    "image": "water_chestnut_icon",
+    "color_category": "white_brown",
+    "benefits": ["unique cell walls", "waste elimination", "crunchy texture"],
+    "properties": {"family": "Cyperaceae", "best_eaten": ["stir-fried", "raw"]}
+  },
+  {
+    "id": 611,
+    "name": "white potatoes",
+    "description": "A comfort food that becomes a powerhouse of resistant starch when cooked and allowed to cool.",
+    "image": "white_potato_icon",
+    "color_category": "white_brown",
+    "benefits": ["resistant starch", "satiety", "potassium"],
+    "properties": {"family": "Nightshade", "best_eaten": ["boiled and cooled", "baked"]}
+  },
+  {
+    "id": 612,
+    "name": "ginger root",
+    "description": "Contains digestive enzymes that accelerate gastric emptying and reduce bloating and nausea.",
+    "image": "ginger_icon",
+    "color_category": "white_brown",
+    "benefits": ["digestive enzymes", "accelerates gastric emptying", "anti-nausea"],
+    "properties": {"family": "Zingiberaceae", "best_eaten": ["grated fresh", "steeped"]}
+  }
+]
