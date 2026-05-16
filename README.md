@@ -2,12 +2,17 @@
 
 Welcome to BiomEat - a health and nutrition tracking app designed to feed your gut microbiome.  
 
+
 **Application developer**: Na Eun Chin  
 **Last updated**: April 24, 2026  
 
 ## Project Description 
 
 BiomEat is a Flutter application that helps users track their weekly vegetable intake to achieve the goal of eating 30 unique plants per week for optimal gut health, as suggested by scientific research.
+
+## Project Demonstration
+
+https://youtu.be/HNYgQ7w1rSY 
 
 ## Key Features 
 
