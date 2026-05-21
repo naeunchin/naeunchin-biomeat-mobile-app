@@ -77,3 +77,6 @@ N/A
 
 - Migrate data storage to the cloud for improved scalability.
 - Add input validation to ensure weekly goals do not exceed the total number of unique vegetables in the app's database.
+
+© 2026 [Na Eun Chin]. All Rights Reserved.
+This project is for demonstration purposes only as a personal project. Unauthorized copying, modification, or distribution of this codebase is strictly prohibited.
